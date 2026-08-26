@@ -14,8 +14,7 @@ Software engineer focused on backend systems, AI-powered products, and developer
 
 🔭 &nbsp;I'm currently working on **Tislim, a modular cross-border B2B marketplace built with FastAPI, PostgreSQL, and AI-powered workflows.**  
 🌱 &nbsp;I'm currently learning **Distributed systems, production AI engineering, LLM infrastructure, and scalable backend architecture.**  
-👯 &nbsp;I'm looking to collaborate on **Open-source backend infrastructure, AI engineering tools, and developer productivity projects.**  
-🤔 &nbsp;I'm looking for help with **I would leave this blank. On a recruiter-facing profile, it doesn't add much unless you genuinely need collaborators for a specific technical problem.**  
+👯 &nbsp;I'm looking to collaborate on **Open-source backend infrastructure, AI engineering tools, and developer productivity projects.**    
 💬 &nbsp;Ask me about **FastAPI, PostgreSQL, backend architecture, test automation, and building AI features into real products.**  
 😄 &nbsp;Pronouns: **He/him/his**  
 ⚡ &nbsp;Fun fact: **I like taking messy real-world workflows and figuring out how to automate them.**
